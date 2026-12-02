@@ -11,7 +11,7 @@ final class GreeterTest extends TestCase
 {
     public function testGreet(): void
     {
-        self::assertSame('Cześć, Ola!', (new Greeter())->greet('Ola'));
+        self::assertSame('Cześć, Ola!', (new Greeter())->greet('Ala'));
     }
 
     public function testGreetEn(): void
